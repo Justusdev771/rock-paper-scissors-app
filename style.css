@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background: lightgray;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    color: navy;
+}
+.game{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.player{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px gray;
+}
+button{
+    background: teal;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background: darkgreen;
+}
+#result{
+    margin-top: 30px;
+    font-size: 1.5em;
+    color: black;
+}
+.scoreboard{
+    margin-top: 30px;
+    background: white;
+    padding: 15px;
+    display: inline-block;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+}

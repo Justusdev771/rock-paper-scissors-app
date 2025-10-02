@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors
+        - 2 players
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>
+        Rock Paper Scissors - 2 players
+    </h1>
+    <div class="game">
+        <div class="player">
+            <h2>Player 1</h2>
+            <button onclick="makeChoice(1,'rock')">Rock</button>
+            <button onclick="makeChoice(1,'paper')">Paper</button>
+            <button onclick="makeChoice(1,'scissors')">Scissors</button>
+
+        </div>
+        <div class="player">
+            <h2>Player 2</h2>
+            <button onclick="makeChoice(2,'rock')">Rock</button>
+            <button onclick="makeChoice(2,'paper')">Paper</button>
+            <button onclick="makeChoice(2,'scissors')">Scissors</button>
+
+        </div>
+
+    </div>
+    <h2 id="result">Waiting for choices...</h2>
+
+    <div class="scoreboard">
+        <h2>Scoreboard</h2>
+        <p>Player 1: <span id="score1">0</span></p>
+        <p>Player 2: <span id="score2">0</span></p>
+        <button onclick="resetScore()">Reset Score</button>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
